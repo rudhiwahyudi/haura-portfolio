@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F8FAFC;
+  --foreground: #0F172A;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* Primary & Brand Colors */
+  --color-primary: #2C5EAD;
+  --color-primary-light: #EEF4FC;
+  --color-primary-dark: #1E4680;
+  
+  /* Secondary Accent Colors */
+  --color-accent: #2C5EAD;
+  --color-accent-light: #EEF4FC;
+  --color-accent-dark: #1E4680;
+  
+  /* Neutral Color Variations */
+  --color-cream: #FFFFFF;
+  --color-beige: #F1F5F9;
+  --color-charcoal: #0F172A;
+  --color-muted: #64748B;
+  --color-warm-gray: #E2E8F0;
+  
+  /* Typography Configuration */
+  --font-serif: var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Elegant scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
